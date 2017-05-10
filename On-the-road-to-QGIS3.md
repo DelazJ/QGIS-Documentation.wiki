@@ -13,16 +13,18 @@ Ideas to structure the next QGIS documentation generation
 
 ## Update PyQGIS Cookbook and Training manuals
 
-* Priority to PyQGIS Cookbook
+Priority to PyQGIS Cookbook
 
 ## Separate release-related documentation from "static" one
 See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-release-independent-documents-td5318107.html
 
-## Other improvements (if not done before)
+## Other improvements (if not done meanwhile)
 
 * New identity of QGIS Website and Documentation
 * Add translated rate to QGIS webpage
 * Figures numbering
 * Fix PDF documentation
-* Improve search bar 
+* Improve search bar
+* Reduce top margin of some section title (level 2 & 3?) and increase font size of some section title (level 4)
+* In translated doc, text size and margin, especially in lists, are not the same than english one
 * Structure something that ensures QGIS Documentation uses its budget: find missing beats, needs...
