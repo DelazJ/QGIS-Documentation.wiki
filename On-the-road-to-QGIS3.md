@@ -7,13 +7,27 @@ Ideas to structure the next QGIS documentation generation
 
 ## Relation between QGIS Docs and Desktop
 
+Links to doc sections are added to QGIS Desktop context help buttons. Nice!! Now, How do we manage update? How do we manage translation process regarding this change? How do we ensure that links are still valid?
+The better those considerations are managed, the better using doc to provide help in application experience will be a success for the project. Some ideas below:
+
+* Need to check if there's a default doc link added to QGIS3? What could that be?
+  Proposal in case nothing is done in this sense (afaics): have a dynamic link that will use the current QGIS version in the link.
+  - if the version matches a released doc version (e.g. 3.2), nice
+  - if it doesn't match any released doc version (e.g. 3.4), should we use testing ( i.e. 3.6) link or the version released before that Desktop version (i.e. 3.2)?
 * QGIS Desktop relies on full hyperlink to doc page. Because new features are continuously added, current title of sections/chapters can become inappropriate (too restrictive e.g), hence changed --> Risk of a #404 page. Also, due to docs restructuring, sections can move and break links. So, Is that possible to use the internal link of sections (which has actually no reason to get changed)?
 * Maintain a list of correspondence between Desktop help buttons and doc webpage (seems that should be done at doc level - https://github.com/qgis/QGIS/pull/4023#discussion_r96844564)
 * Given that 2.18 doc will be translatable while 3.x doc will only be released and translated for 3.2 (9-12 months later), it'd be nice to have 2.18 doc follow the 3.x doc structure. Why? To ensure that link will fall back from 
 
+## Improve Doc Server behavior
+
+* If someone wants to go to http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/vector_properties.html#provide-an-ui-file and the last bits of the link (provide-an-ui-file) is no longer accessible, the link should fallback on http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/vector_properties.html. This will strengthen link to QGIS Desktop, avoiding 404 page in case of broken link
+* If someone wants to go to http://docs.qgis.org/testing/fr/docs/user_manual/working_with_vector/vector_properties.html, instead of returning a NOT FOUND page, it would be nice to fallback to the english version of the page ie, http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/vector_properties.html
+* Tackle the use of double slash (/) in the hyperlink (eg, http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector//vector_properties.html): do not return an unformatted page (see https://github.com/qgis/QGIS-Documentation/issues/1675)
+* The search bar: make it powerful and using localized expression; Results should be relevant and ordered by relevance
+
 ## Update PyQGIS Cookbook and Training manuals
 
-Priority to PyQGIS Cookbook
+With a priority to PyQGIS Cookbook
 
 ## Separate release-related documentation from "static" one
 See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-release-independent-documents-td5318107.html
@@ -24,7 +38,6 @@ See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-releas
 * Add translated rate to QGIS webpage
 * Figures numbering
 * Fix PDF documentation
-* Improve search bar
 * Reduce top margin of some section title (level 2 & 3?) and increase font size of some section title (level 4)
 * In translated doc, text size and margin, especially in lists, are not the same than english one
 * Structure something that ensures QGIS Documentation uses its budget: find missing beats, needs...
