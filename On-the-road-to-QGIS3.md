@@ -14,7 +14,7 @@ The better those considerations are managed, the better using doc to provide hel
   Proposal in case nothing is done in this sense (afaics): have a dynamic link that will use the current QGIS version in the link.
   - if the version matches a released doc version (e.g. 3.2), nice
   - if it doesn't match any released doc version (e.g. 3.4), should we use testing ( i.e. 3.6) link or the version released before that Desktop version (i.e. 3.2)?
-* QGIS Desktop relies on full hyperlink to doc page. Because new features are continuously added, current title of sections/chapters can become inappropriate (too restrictive e.g), hence changed --> Risk of a #404 page. Also, due to docs restructuring, sections can move and break links. So, Is that possible to use the internal link of sections (which has actually no reason to get changed)?
+* QGIS Desktop relies on full hyperlink to doc page, hence uses the section title. Because new features are continuously added, current title of sections/chapters can become inappropriate (too restrictive e.g), hence changed --> Risk of a #404 page. Also, due to docs restructuring, sections can move and break links. So, Is that possible to use the internal link of sections (which has actually no reason to get changed)?
 * Maintain a list of correspondence between Desktop help buttons and doc webpage (seems that should be done at doc level - https://github.com/qgis/QGIS/pull/4023#discussion_r96844564)
 * Given that 2.18 doc will be translatable while 3.x doc will only be released and translated for 3.2 (9-12 months later), it'd be nice to have 2.18 doc follow the 3.x doc structure. Why? To ensure that link will fall back from 
 
@@ -41,3 +41,4 @@ See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-releas
 * Reduce top margin of some section title (level 2 & 3?) and increase font size of some section title (level 4)
 * In translated doc, text size and margin, especially in lists, are not the same than english one
 * Structure something that ensures QGIS Documentation uses its budget: find missing beats, needs...
+* Improve set of sample data with dxf or dwg files
