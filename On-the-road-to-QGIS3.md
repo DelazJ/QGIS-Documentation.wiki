@@ -47,5 +47,5 @@ See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-releas
 
 ## For website
 
-Add rate of translation for each language and QGIS project from Transifex
-Discuss need of publishing a blog post to advertise when new case study is added. Those are very valuable information that I'm afraid few people are aware of
+* Add rate of translation for each language and QGIS project from Transifex
+* Discuss need of publishing a blog post to advertise when new case study is added. Those are very valuable information that I'm afraid few people are aware of
