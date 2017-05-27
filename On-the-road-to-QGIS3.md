@@ -44,3 +44,8 @@ See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-releas
 * In translated doc, text size and margin, especially in lists, are not the same than english one
 * Structure something that ensures QGIS Documentation uses its budget: find missing beats, needs...
 * Improve set of sample data with dxf or dwg files
+
+## For website
+
+Add rate of translation for each language and QGIS project from Transifex
+Discuss need of publishing a blog post to advertise when new case study is added. Those are very valuable information that I'm afraid few people are aware of
