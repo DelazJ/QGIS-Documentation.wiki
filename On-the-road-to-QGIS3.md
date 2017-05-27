@@ -24,6 +24,7 @@ The better those considerations are managed, the better using doc to provide hel
 * If someone wants to go to http://docs.qgis.org/testing/fr/docs/user_manual/working_with_vector/vector_properties.html, instead of returning a NOT FOUND page, it would be nice to fallback to the english version of the page ie, http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/vector_properties.html
 * Tackle the use of double slash (/) in the hyperlink (eg, http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector//vector_properties.html): do not return an unformatted page (see https://github.com/qgis/QGIS-Documentation/issues/1675)
 * The search bar: make it powerful and using localized expression; Results should be relevant and ordered by relevance
+* Improve doc build time: caching files?
 
 ## Update PyQGIS Cookbook and Training manuals
 
