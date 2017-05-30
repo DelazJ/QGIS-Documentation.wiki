@@ -24,6 +24,7 @@ The better those considerations are managed, the better using doc to provide hel
 * If someone wants to go to http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/vector_properties.html#provide-an-ui-file and the last bits of the link (provide-an-ui-file) is no longer accessible, the link should fallback on http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/vector_properties.html. This will strengthen link to QGIS Desktop, avoiding 404 page in case of broken link
 * If someone wants to go to http://docs.qgis.org/testing/fr/docs/user_manual/working_with_vector/vector_properties.html, instead of returning a NOT FOUND page, it would be nice to fallback to the english version of the page ie, http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector/vector_properties.html
 * Tackle the use of double slash (/) in the hyperlink (eg, http://docs.qgis.org/testing/en/docs/user_manual/working_with_vector//vector_properties.html): do not return an unformatted page (see https://github.com/qgis/QGIS-Documentation/issues/1675)
+* Avoid online search tool (e.g. Google) returning 2.2/2.6/2.8 pages when looking for a doc page instead of more recent doc release
 * The search bar: make it powerful and using localized expression; Results should be relevant and ordered by relevance
 * Improve doc build time: caching files?
 
@@ -42,7 +43,7 @@ See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-releas
 * Fix PDF documentation
 * Reduce top margin of some section title (level 2 & 3?) and increase font size of some section title (level 4)
 * In translated doc, text size and margin, especially in lists, are not the same than english one
-* Structure something that ensures QGIS Documentation uses its budget: find missing beats, needs...
+* Structure something that ensures QGIS Documentation spends its budget: what do we need...
 * Improve set of sample data with dxf or dwg files
 
 ## For website
