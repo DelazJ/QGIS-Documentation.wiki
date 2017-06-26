@@ -46,8 +46,18 @@ See http://osgeo-org.1560.x6.nabble.com/Qgis-community-team-Management-of-releas
 * In translated doc, text size and margin, especially in lists, are not the same than english one
 * Structure something that ensures QGIS Documentation spends its budget: what do we need...
 * Improve set of sample data with dxf or dwg files
+* Create an issue report template to avoid invalid reports (explaining what this repository is about, asking whether the issue is about the online doc, the link to the section concerned...)
 
 ## For website
 
 * Add rate of translation for each language and QGIS project from Transifex
 * Discuss need of publishing a blog post to advertise when new case study is added. Those are very valuable information that I'm afraid few people are aware of
+
+## Attract new writers
+
+A lot has already been done to help new contributors ( a detailed doc guidelines, including a step-by-step process for first git/github contributions). While a git Faq was planned (see https://github.com/qgis/QGIS-Documentation/issues/1270), I'm no longer sure it's the way to go, it's worth the effort. Git issues will be fixed when raised by.contributor. However, we can:
+
+* Make an excessive use of the *easy* label to filter the numerous issues generated for 3.0. We need to focus on big issues and if we can indicate to beginners what they could easily work and get their help, it'd be nice
+* Add to the easy issue reports a tip on how the issue could be solved. This will give some help, guidance and confidence to newcomers
+* (don't know if it works but...) Create a "First contributions" label (until the writer has 5 pull-requests merged) - it could emulate people trying to leave that beginner's status (let's dream).
+
