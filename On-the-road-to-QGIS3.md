@@ -10,10 +10,11 @@ Ideas to structure the next QGIS documentation generation
 Links to doc sections are added to QGIS Desktop dialog help buttons. Nice!! Now, How do we manage update? How do we manage translation process regarding this change? How do we ensure that links are still valid?
 The better those considerations are managed, the better using doc to provide help in application experience will be a success for the project. Some concerns below:
 
-* A default link is provided, using the qgis_version (currently 2.99 returns `testing`) and the user locale. The issue is that `testing` doc is only in English hence for non english environment, a "404 NOT FOUND" error is by default returned.
+* A default link is provided, using the qgis_version (currently 2.99 returns `testing`) and the user locale. 
+  - The first issue is that `testing` doc is only in English (`en`) hence for non english environment (including American English - `en-US`), a "404 NOT FOUND" error is by default returned. And we do not propose `en` language in qgis locales settings. So except those whose locale system is `en`, it will fail for most of us.
   - if the language does not exist, we should return the english version (which will "unfortunately" (?) be the case for a long moment given that no 3.x doc is going to be released soon)
-  - Because 3.0 and neither 3.2 are LTR, the first QGIS3 documentation released (and translatable) will be 3.4 (in july 2017). What do we offer to non-english people until there?
-  - once 3.0 is released, 3.1 will match `testing`. Which link will a 3.0 button return? Still testing, which might contain at some point features from 3.1? Or should we rely on an older, translated but not fully featured doc, i.e 2.18?
+  - Because 3.0 and neither 3.2 are LTR, the first QGIS3 documentation released (and translatable) will be 3.4 (in july 2018). What do we offer to non-english people until there?
+  - once 3.0 is released, 3.1 will match `testing`. Which link will a 3.0 button return? Still testing, which might contain at some point features from 3.1, 3.2 ...? Or should we rely on an older, translated but not fully featured doc, i.e 2.18?
   - **Question**: Is that possible to have testing doc somehow translated without pushing it to transifex? I mean we pick translations from the released branch (e.g. 2.18) and show them in a testing doc (with a language selector combobox)? Of course that document will be a mix of english and localized language (where strings match).
 
 * QGIS Desktop relies on full hyperlink to doc page, hence uses the section title. Because new features are continuously added, current title of sections/chapters can become inappropriate (too restrictive e.g), hence changed --> Risk of a #404 page. Also, due to docs restructuring, sections can move and break links (see eg https://github.com/qgis/QGIS/pull/4941). So, Is that possible to use the internal link of sections (which has likely no real reason to get changed)?
