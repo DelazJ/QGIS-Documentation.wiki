@@ -1,10 +1,5 @@
 Ideas to structure the next QGIS documentation generation
 
-## Structure the Supported format chapter (fixed in [#1938](https://github.com/qgis/QGIS-Documentation/issues/1938))
-
-* Place this chapter out of the Vector chapter and make it as first level chapter (near Vector, raster... chapters)
-* Would be nice to merge all the sections related to opening data (see https://github.com/qgis/QGIS-Documentation/issues/1088)
-
 ## Relation between QGIS Docs and Desktop
 
 Links to doc sections are added to QGIS Desktop dialog help buttons. Nice!! Now, How do we manage update? How do we manage translation process regarding this change? How do we ensure that links are still valid?
