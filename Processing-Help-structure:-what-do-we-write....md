@@ -14,3 +14,17 @@ This is an attempt to formalise the algorithm help. It could sound bureaucratic 
 - it could be reused as Processing help guidelines
 - …
 
+## Title: Algorithm names
+- An anchor is currently placed at the top of each algorithm, built based on the following sequencing: provider_namewithunderscore ie `qgis_bounding_boxes`, `qgis_buffer`... Is that compatible with what is expected from the QGIS application help system?
+- Do we add an icon near the name (for those algs that have a dedicated one)? (see https://github.com/qgis/QGIS-Documentation/issues/2216)
+  - Pro: it will help user to quickly identify features
+  - Cons: it may appear in the table of contents. Is that undesirable?
+
+
+
+
+
+
+
+
+
