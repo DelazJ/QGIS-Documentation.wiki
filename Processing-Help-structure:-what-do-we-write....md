@@ -13,18 +13,46 @@ This is an attempt to formalise the algorithm help. It could sound bureaucratic 
 - we can reuse sentences, helping translators to minimize their effort and easily figure out the context of translation
 - it could be reused as Processing help guidelines
 - …
+***
 
 ## Title: Algorithm names
-- An anchor is currently placed at the top of each algorithm, built based on the following sequencing: provider_namewithunderscore ie `qgis_bounding_boxes`, `qgis_buffer`... Is that compatible with what is expected from the QGIS application help system?
-- Do we add an icon near the name (for those algs that have a dedicated one)? (see https://github.com/qgis/QGIS-Documentation/issues/2216)
+**Decided**
+- Add an anchor at the top of each algorithm, built based on the following sequencing: provider_namewithunderscore ie `qgis_bounding_boxes`, `qgis_buffer`... Is that naming compatible with what is expected from the QGIS application help system?
+- Name the algorithm like in the application
+
+**Question**
+
+- For the algs that have a dedicated icon, do we add one near their name (see https://github.com/qgis/QGIS-Documentation/issues/2216)?
   - Pro: it will help user to quickly identify features
   - Cons: it may appear in the table of contents. Is that undesirable?
 
+## Description
+A description should mention the following information
+1. what it does:
+   1. a first short sentence specifying the operation that is done, the kind of expected result. eg,
+   > Creates
+   1. more information whether it uses some variables
+
+1. whether it creates a new layer or not (we should reuse the same sentence 
 
 
 
+Call # | Value | 
+------- | ----- |
+toto | tata |
 
 
+### Parameters
+Each parameter used by the algorithm should be mentioned with type of values (and default value if concerned)
+#### Input layer
+We should avoid description like 
+> ``Input Layer`` [vector: any]
+>
+> Input vector layer
 
+and prefer description like 
+> ``Input Layer`` [vector: any]
+>
+> Vector layer to select the features from
 
 
