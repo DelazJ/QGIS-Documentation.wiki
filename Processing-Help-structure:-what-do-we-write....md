@@ -38,14 +38,16 @@ A description should mention the following information
 1. what it does: a first short sentence specifying the operation that is done, the kind of expected result.
 1. more information whether it uses some variables
 1. whether it creates a new layer or not (we should try to reuse the same sentence)
+1. try to reuse existing sentences
 
 **Some examples below**
 
 > Calculates the bounding box (envelope) of each feature in an input layer.
   Polygon and line geometries are supported.
 
---> Does it create a new layer? With or without geometry?
+--> Does it create a new layer? With or without geometry? We can't tell here.
 
+some good ones?
 > Takes a polygon layer and removes holes in polygons. It creates a new vector layer
   in which polygons with holes have been replaced by polygons with only their external
   ring. Attributes are not modified.
@@ -71,6 +73,13 @@ and prefer description like
 > ``Input Layer`` [vector: any]
 >
 > Vector layer to select the features from
+
+
+**Geometry predicates**: 
+Do we need to list them for each algorithm?
+Could be nice to have a place (in Processing intro) to describe what they really mean (eg, can A be within B if they share boundary but all A interior is in B?)
+Explain what QGIS vs GEOS for geometry check means
+
 
 ### Screenshots
 
